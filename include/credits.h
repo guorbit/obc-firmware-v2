@@ -10,8 +10,12 @@ const char creditsList[] =
     "Saliha Afridi\r\n"
     "Moishe Pang\r\n"
     "Arundati Asha\r\n"
-    "Sara Abuu\r\n";
+    "Sara Abuu\r\n"
+    "David Feng\r\n";
 
-void credits();  // declaring 'credits' function
+/**
+ * @brief print a list of contributors to the serial port as a credits roll
+ */
+void credits();
 
 #endif
