@@ -1,0 +1,9 @@
+<map id="include/watchdog.hpp" name="include/watchdog.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="77,5,224,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,69,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,34,71,73,68,68,130,29"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="93,79,208,105"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="153,31,153,63,148,63,148,31"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="232,79,380,105"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="178,29,267,70,265,75,176,34"/>
+</map>

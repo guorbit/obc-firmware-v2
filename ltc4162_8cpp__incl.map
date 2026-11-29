@@ -1,0 +1,18 @@
+<map id="src/ltc4162.cpp" name="src/ltc4162.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="123,5,232,31"/>
+<area shape="rect" id="Node000002" href="$ltc4162_8h.html" title=" " alt="" coords="141,79,214,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,31,180,63,175,63,175,31"/>
+<area shape="rect" id="Node000006" href="$ina219_8h.html" title=" " alt="" coords="47,79,116,105"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="163,34,111,72,108,68,160,29"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="238,79,298,105"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="195,29,243,67,240,72,191,34"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,153,81,178"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="156,108,80,147,78,143,154,103"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="105,153,162,178"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="173,106,151,141,147,138,168,103"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="186,153,246,178"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="186,104,205,138,200,140,182,106"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="78,106,59,140,54,138,73,104"/>
+<area shape="poly" id="edge7_Node000006_Node000004" title=" " alt="" coords="92,103,118,138,114,142,88,106"/>
+<area shape="poly" id="edge8_Node000006_Node000005" title=" " alt="" coords="106,103,181,143,179,147,103,108"/>
+</map>

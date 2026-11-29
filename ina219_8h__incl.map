@@ -1,0 +1,9 @@
+<map id="include/ina219.h" name="include/ina219.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="76,5,191,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,81,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,34,72,72,68,67,117,29"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="105,79,162,105"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="136,31,136,63,131,63,131,31"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="186,79,246,105"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="149,30,193,67,189,71,146,34"/>
+</map>
