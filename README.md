@@ -25,3 +25,10 @@ If you have been assigned a task, then please move it to the `In Progress` colum
 Please keep `main.cpp` clean. Create new features in new files (`feature_name.cpp` and `feature_name.h`) and only add an `include` and the relevant function calls to run your feature to `main.cpp`.  
 
 Nobody shall push to the `main` branch.  Feature requests and bug reports will be opened and individual feature or bug branches will be created to address these. [This page on the GitHub Docs](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-a-branch-for-an-issue) describes how to make a branch for an issue.  Please create branches with the name `feature-featurename` or `bug-bugname`. 
+
+## See Also
+
+- [PlatformIO Docs](https://docs.platformio.org/en/latest/)
+- [Arduino Language Reference](https://docs.arduino.cc/language-reference/)
+- [STM32duino Reference](https://stm32duino.github.io/latest/)
+- [Description of STM32F4 HAL drivers](https://www.st.com/resource/en/user_manual/um1725-description-of-stm32f4-hal-and-lowlayer-drivers-stmicroelectronics.pdf)
